@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>My darkside</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Georgia', serif;
+}
+
+/* Fondo completo ajustado */
+body {
+    background-image: url('https://i.postimg.cc/8zWDPkTx/Picsart-25-12-24-13-07-41-396.png');
+    background-size: cover;               /* Cubre toda la pantalla */
+    background-position: center 35%;      /* Ajusta verticalmente la imagen */
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Botón centrado */
+button {
+    padding: 16px 36px;
+    font-size: 20px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.9);
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(255,255,255,0.8);
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 2;
+}
+
+.modal-content {
+    max-width: 700px;
+    width: 90%;
+    background: #111;
+    color: #eee;
+    padding: 30px;
+    border-radius: 15px;
+    max-height: 85vh;
+    overflow-y: auto;
+}
+
+.modal-content h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.close {
+    text-align: right;
+    cursor: pointer;
+    font-size: 22px;
+    color: #aaa;
+}
+
+.close:hover {
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Botón centrado -->
+<button onclick="openLetter()">Abrir carta</button>
+
+<!-- Modal -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <div class="close" onclick="closeLetter()">✕</div>
+        <h2>My darkside</h2>
+
+        <p>Sigo pensando en ti, después de tanto tiempo, después de tanta distancia, después de todo.</p>
+
+        <p>Pienso en ti en cada segundo, en cada canción, en cada letra, en cada sueño, en cada cosa que compartimos, en cada cosa que conocemos, en cada cosa que odiamos, en cada cosa que amamos. Pienso en ti; te veo en todo, siempre estás allí. Te encuentro en cada canción, como si la letra hablara de ti.</p>
+
+        <p>Eres tan hermosa como una canción de Cerati, tan perfecta como un álbum de Pink Floyd, tan loca y llena de energía como Axl. Lo eres todo, tan buena que el mundo no te merece. Eso es lo que pienso de ti.</p>
+
+        <p>Sé que pasamos por muchas cosas: por muchos problemas, por un distanciamiento que jamás tuvo que ocurrir y por malas decisiones que tomé. Pero mi amor por ti nunca cambió.</p>
+
+        <p>Te quiero y te amo tanto como amo la música. Eres una de las mejores cosas que me pasaron en la vida. Conocerte fue lo mejor del mundo. Saber que hay otro melómano como yo me llena de alegría. Siempre estás allí cuando más te necesito, eres mi lugar seguro, eres mi playlist favorita, significas mucho para mí. Jamás vuelvas a pensar que te odio o que no te amo; eso nunca cambiará.</p>
+
+        <p>Espero que esta carta despeje tus dudas sobre lo que siento por ti en realidad, tonta &lt;3</p>
+
+        <p><strong>PD:</strong> ¡Feliz Navidad! (La Navidad fue eclipsada).</p>
+    </div>
+</div>
+
+<script>
+function openLetter() {
+    document.getElementById("modal").style.display = "flex";
+}
+
+function closeLetter() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
